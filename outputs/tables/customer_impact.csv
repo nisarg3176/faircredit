@@ -1,0 +1,3 @@
+model,n,approvals,denials,false_rejections,risky_approvals,manual_review,false_rejection_rate,risky_approval_rate,manual_review_rate
+Baseline XGBoost,7500,6588,912,295,1042,484,0.0393,0.1389,0.0645
+ThresholdOpt (DP),7500,6405,1095,398,962,484,0.0531,0.1283,0.0645

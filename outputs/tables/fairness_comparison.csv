@@ -1,0 +1,7 @@
+method,family,dp_gap,eo_gap,dp_gap_reduction_%,eo_gap_reduction_%,balanced_accuracy,accuracy
+Baseline XGBoost,—,0.0282,0.0343,0.0,0.0,0.6607,0.8217
+Reweighing,pre-processing,0.0243,0.0218,13.9,36.5,0.6581,0.8207
+ExpGrad (DP),in-processing,0.0229,0.0159,18.8,53.8,0.6578,0.8223
+ExpGrad (EO),in-processing,0.0241,0.0186,14.4,45.6,0.658,0.8219
+ThresholdOpt (EO),post-processing,0.0148,0.0338,47.5,1.6,0.6763,0.8171
+ThresholdOpt (DP),post-processing,0.0,0.0163,99.8,52.4,0.676,0.8187

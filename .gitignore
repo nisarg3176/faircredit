@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+
+# Run logs are regenerated on every run
+outputs/logs/*.log
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
